@@ -145,7 +145,7 @@ manifest:
     # dya-inertia-hook入りfork。weak hookのみで本体改変なし。
     - name: zmk-input-processor-scroll-inertia
       remote: Daytona0306
-      revision: 8e6b50f5ce9efd200c89d59fde7cbe5143e4857c  # track: dya-inertia-hook
+      revision: 83bf778b90b3b0f242c460cd74823ca50ac2fec8  # track: dya-inertia-hook
 
     # ── hold-tap / inertia 実行時調整 (torabo-tsuki LP 移植) ──
     - name: zmk-feature-holdtap-config
@@ -154,5 +154,9 @@ manifest:
     - name: zmk-feature-inertia-config
       remote: Daytona0306
       revision: 524cd4811f137fb128ad28a8d1460c8ed91f3b40  # track: main
+    # ── 機種共通の定義 (ジェスチャーなど)。moNa2 / torabo-tsuki LP / 小人キーで共有 ──
+    - name: zmk-dya-common
+      remote: Daytona0306
+      revision: e4cf8c2fe5816a291b76187c69792a9cfdd27773  # track: ccr-18c0f811-gen3zl
   self:
     path: config
