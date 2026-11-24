@@ -145,7 +145,7 @@ manifest:
     # dya-inertia-hook入りfork。weak hookのみで本体改変なし。
     - name: zmk-input-processor-scroll-inertia
       remote: Daytona0306
-      revision: 83bf778b90b3b0f242c460cd74823ca50ac2fec8  # track: dya-inertia-hook (pause-mod 対応版)
+      revision: 83bf778b90b3b0f242c460cd74823ca50ac2fec8  # track: dya-inertia-hook
 
     # ── hold-tap / inertia 実行時調整 (torabo-tsuki LP 移植) ──
     - name: zmk-feature-holdtap-config
