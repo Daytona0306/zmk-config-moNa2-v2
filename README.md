@@ -6,7 +6,8 @@ ZMK v0.4 系（Zephyr 4.1 / HWMv2）で、DYA Studio の機能を一通り有効
 * v0.3 から上げる場合は、先に `mona2_reset` を左右に焼いてください。設定の保存形式が変わっています
 * キーマップは DYA Studio で編集できます (Flash に保存。ファイルにも残すなら `config/mona2.keymap` に書き写す)。
   keymap-editor は GitHub 連携が終わったので使っていません。図は下の「キーマップ」を見てください
-
+* Ctrl (または Cmd) を押しながらボールでスクロールすると、ズームが1ノッチずつ進む
+  (`modules/zoom-step`、torabo-tsuki LP・小人キーと同じもの)。押している間は慣性スクロールも止まる
 
 ## キーマップ
 
@@ -78,7 +79,7 @@ iPad レイヤーは Windows との**差分だけ**を書いてあり、残り�
 **レイヤー番号は複数のファイルに散らばっています。** 順序を変えるときは以下すべてを追従させてください。
 
 * `config/mona2.keymap` の `&lt` / `&mo` / `&to`、および `mscbase` / `msclyr` の `active-layers`
-* `config/gestures.dtsi` の `GESTURE_ROUTE(N, ...)`
+* `config/mona2.keymap` の `DYA_GESTURE_BASE_LAYER` / `DYA_GESTURE_LAYER_ARROW` (ジェスチャー定義本体は 3 台共通の [zmk-dya-common](https://github.com/Daytona0306/zmk-dya-common))
 * `boards/shields/mona2/mona2.dtsi` の `active-layers = <BIT(N)>`
 * `boards/shields/mona2/mona2_r.overlay` の慣性スクロールの `layer`
 * `config/mona2_r.conf` の `CONFIG_ZMK_DEFAULT_LAYER_MIN/MAX_INDEX`
