@@ -37,7 +37,13 @@
 /* &mg_set N を提供。押している間だけ RPC 側のセットが有効になる。
  * ただし Studio からは割り当てられないので、下の mg_set_0/1/2 を使う。 */
 #include <mouse-gesture-rpc.dtsi>
-#include "gestures.dtsi"
+/* ジェスチャー定義は 3 台共通 (zmk-dya-common)。機種差はここだけ。
+ * moNa2 は矢印が 6、7 が Bluetooth、タブ以降が 8〜12 なので、
+ * BASE を 7 にして矢印だけ 6 に上書きする。 */
+#define DYA_GESTURE_LISTENER    trackball_central_listener
+#define DYA_GESTURE_BASE_LAYER  7
+#define DYA_GESTURE_LAYER_ARROW 6
+#include <dya-common/gestures.dtsi>
 
 /* DYA Studio 用の「セット番号固定」ジェスチャーキー。
  *

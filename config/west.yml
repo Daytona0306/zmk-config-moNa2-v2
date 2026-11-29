@@ -154,5 +154,9 @@ manifest:
     - name: zmk-feature-inertia-config
       remote: Daytona0306
       revision: 5930975f80745a8ffb32b276fc3f3afd77e461ac  # track: main
+    # ── 機種共通の定義 (ジェスチャーなど)。moNa2 / torabo-tsuki LP / 小人キーで共有 ──
+    - name: zmk-dya-common
+      remote: Daytona0306
+      revision: ecb9f56fb29e771c9d238067349e58043e0b82aa  # track: main
   self:
     path: config
